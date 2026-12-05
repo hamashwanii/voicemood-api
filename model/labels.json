@@ -29,49 +29,73 @@
   "normalize": "zero_mean_unit_variance",
   "base_model": "facebook/wav2vec2-base",
   "parameters": 94570632,
-  "model_version": "voice_mood_wav2vec2_v4",
-  "datasets": "RAVDESS, CREMA-D, VocalSound (laughter as happy; coughs, sneezes, sniffs, throat clearing as neutral)",
+  "model_version": "voice_mood_wav2vec2_v5",
+  "datasets": "RAVDESS, CREMA-D (American), ESD English, SAVEE (British), JL-Corpus (New Zealand), EmoV-DB (North American), VocalSound (laughter as happy; coughs, sneezes, sniffs, throat clearing as neutral)",
   "test_metrics": {
     "RAVDESS": {
       "recordings": 360,
-      "accuracy": 0.775,
-      "balanced_accuracy": 0.7734375,
-      "macro_f1": 0.7722303796163643
+      "accuracy": 0.7694444444444445,
+      "balanced_accuracy": 0.7604166666666667,
+      "macro_f1": 0.7612531928705963
     },
     "CREMA-D": {
       "recordings": 1557,
-      "accuracy": 0.6814386640976237,
-      "balanced_accuracy": 0.684917138661632,
-      "macro_f1": 0.6804336817027691
+      "accuracy": 0.7064868336544637,
+      "balanced_accuracy": 0.7079538052178905,
+      "macro_f1": 0.708202558909521
+    },
+    "ESD": {
+      "recordings": 3500,
+      "accuracy": 0.6882857142857143,
+      "balanced_accuracy": 0.6882857142857144,
+      "macro_f1": 0.7064448647631463
+    },
+    "SAVEE": {
+      "recordings": 120,
+      "accuracy": 0.575,
+      "balanced_accuracy": 0.5238095238095238,
+      "macro_f1": 0.5124651075004901
+    },
+    "JL": {
+      "recordings": 360,
+      "accuracy": 0.8777777777777778,
+      "balanced_accuracy": 0.8916666666666666,
+      "macro_f1": 0.8847816401203825
+    },
+    "EmoV": {
+      "recordings": 1447,
+      "accuracy": 0.9847961299239807,
+      "balanced_accuracy": 0.9840410233504508,
+      "macro_f1": 0.9859604328782519
     },
     "home_mic_speech": {
       "recordings": 1917,
-      "accuracy": 0.6786645800730308,
-      "balanced_accuracy": 0.703053827682899,
-      "macro_f1": 0.7004139927644983
+      "accuracy": 0.6870109546165885,
+      "balanced_accuracy": 0.7081243100845027,
+      "macro_f1": 0.6984462863892351
     },
     "all_test_speakers": {
-      "recordings": 3014,
-      "accuracy": 0.79628400796284,
-      "balanced_accuracy": 0.75099946341962,
-      "macro_f1": 0.7520783628619032
+      "recordings": 8441,
+      "accuracy": 0.7856888994195,
+      "balanced_accuracy": 0.7775353916637542,
+      "macro_f1": 0.7623125496878006
     },
     "combined": {
       "recordings": 1917,
-      "accuracy": 0.6990088680229525,
-      "balanced_accuracy": 0.7193786557591291,
-      "macro_f1": 0.7173505643442168
+      "accuracy": 0.7183098591549296,
+      "balanced_accuracy": 0.7369214093731232,
+      "macro_f1": 0.7275503368425876
     }
   },
   "nonverbal_checks": {
-    "laughter_said_happy": 0.9344262295081968,
-    "nonverbal_said_happy": 0.013679890560875513,
-    "sigh_said_happy": 0.07103825136612021
+    "laughter_said_happy": 0.9453551912568307,
+    "nonverbal_said_happy": 0.03967168262653899,
+    "sigh_said_happy": 0.07650273224043716
   },
   "onnx_check": {
     "clips": 120,
     "agreement": 1.0,
     "precision": "float32 (not compressed)"
   },
-  "training_recordings": 7096
+  "training_recordings": 11274
 }
