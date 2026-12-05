@@ -1,0 +1,53 @@
+{
+  "labels": [
+    "neutral",
+    "calm",
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgust",
+    "surprised"
+  ],
+  "model_parts": {
+    "files": [
+      "voice_mood.onnx.part0",
+      "voice_mood.onnx.part1",
+      "voice_mood.onnx.part2"
+    ],
+    "bytes": 122188068
+  },
+  "sampling_rate": 16000,
+  "window_seconds": 4.0,
+  "normalize": "zero_mean_unit_variance",
+  "base_model": "facebook/wav2vec2-base",
+  "parameters": 94570632,
+  "datasets": "RAVDESS audio speech and CREMA-D audio speech",
+  "test_metrics": {
+    "RAVDESS": {
+      "recordings": 360,
+      "accuracy": 0.7611111111111111,
+      "balanced_accuracy": 0.7447916666666667,
+      "macro_f1": 0.7510238644156585
+    },
+    "CREMA-D": {
+      "recordings": 1557,
+      "accuracy": 0.7064868336544637,
+      "balanced_accuracy": 0.7078461572433286,
+      "macro_f1": 0.7061745361413819
+    },
+    "combined": {
+      "recordings": 1917,
+      "accuracy": 0.7167449139280125,
+      "balanced_accuracy": 0.7132666917256663,
+      "macro_f1": 0.7207071210922044
+    }
+  },
+  "onnx_check": {
+    "clips": 360,
+    "pytorch_accuracy": 0.7527777777777778,
+    "onnx_int8_accuracy": 0.7638888888888888,
+    "agreement": 0.9694444444444444
+  },
+  "training_recordings": 6249
+}
