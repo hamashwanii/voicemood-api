@@ -11,43 +11,67 @@
   ],
   "model_parts": {
     "files": [
-      "voice_mood.onnx.part0",
-      "voice_mood.onnx.part1",
-      "voice_mood.onnx.part2"
+      "voice_mood_full.onnx.part0",
+      "voice_mood_full.onnx.part1",
+      "voice_mood_full.onnx.part2",
+      "voice_mood_full.onnx.part3",
+      "voice_mood_full.onnx.part4",
+      "voice_mood_full.onnx.part5",
+      "voice_mood_full.onnx.part6",
+      "voice_mood_full.onnx.part7",
+      "voice_mood_full.onnx.part8",
+      "voice_mood_full.onnx.part9"
     ],
-    "bytes": 122188068
+    "bytes": 378555115
   },
   "sampling_rate": 16000,
   "window_seconds": 4.0,
   "normalize": "zero_mean_unit_variance",
   "base_model": "facebook/wav2vec2-base",
   "parameters": 94570632,
-  "datasets": "RAVDESS audio speech and CREMA-D audio speech",
+  "model_version": "voice_mood_wav2vec2_v4",
+  "datasets": "RAVDESS, CREMA-D, VocalSound (laughter as happy; coughs, sneezes, sniffs, throat clearing as neutral)",
   "test_metrics": {
     "RAVDESS": {
       "recordings": 360,
-      "accuracy": 0.7611111111111111,
-      "balanced_accuracy": 0.7447916666666667,
-      "macro_f1": 0.7510238644156585
+      "accuracy": 0.775,
+      "balanced_accuracy": 0.7734375,
+      "macro_f1": 0.7722303796163643
     },
     "CREMA-D": {
       "recordings": 1557,
-      "accuracy": 0.7064868336544637,
-      "balanced_accuracy": 0.7078461572433286,
-      "macro_f1": 0.7061745361413819
+      "accuracy": 0.6814386640976237,
+      "balanced_accuracy": 0.684917138661632,
+      "macro_f1": 0.6804336817027691
+    },
+    "home_mic_speech": {
+      "recordings": 1917,
+      "accuracy": 0.6786645800730308,
+      "balanced_accuracy": 0.703053827682899,
+      "macro_f1": 0.7004139927644983
+    },
+    "all_test_speakers": {
+      "recordings": 3014,
+      "accuracy": 0.79628400796284,
+      "balanced_accuracy": 0.75099946341962,
+      "macro_f1": 0.7520783628619032
     },
     "combined": {
       "recordings": 1917,
-      "accuracy": 0.7167449139280125,
-      "balanced_accuracy": 0.7132666917256663,
-      "macro_f1": 0.7207071210922044
+      "accuracy": 0.6990088680229525,
+      "balanced_accuracy": 0.7193786557591291,
+      "macro_f1": 0.7173505643442168
     }
   },
-  "onnx_check": {
-    "clips": 360,
-    "pytorch_accuracy": 0.7527777777777778,
-    "onnx_int8_accuracy": 0.7638888888888888,
-    "agreement": 0.9694444444444444
+  "nonverbal_checks": {
+    "laughter_said_happy": 0.9344262295081968,
+    "nonverbal_said_happy": 0.013679890560875513,
+    "sigh_said_happy": 0.07103825136612021
   },
-  "training_recordings": 6249
+  "onnx_check": {
+    "clips": 120,
+    "agreement": 1.0,
+    "precision": "float32 (not compressed)"
+  },
+  "training_recordings": 7096
 }
