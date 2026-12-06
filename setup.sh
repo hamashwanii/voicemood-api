@@ -7,7 +7,7 @@ PY="${PY:-3.10}"
 ME="$(whoami)"
 B="https://raw.githubusercontent.com/hamashwanii/voicemood-api/main"
 PARTS=10
-FULL_SIZE=378555115
+FULL_SIZE=378540638
 mkdir -p ~/voicemood/model && cd ~/voicemood
 
 echo "1/4 Downloading the API code..."
